@@ -1,11 +1,13 @@
 FIXED
 - Fixed Mouse Tool not Detecting Mouse
 - Fixed Disable Useless Features Disabling Bluetooth
+- Fixed Update Getting Stuck on Terms Screen
 
 NEW
 - Optimize Spotify Config
 
 IMPROVED
+- Smoother Auto-Updates
 - Updated Fortnite Config
 - Updated Discord Config
 - Improved Disable Useless Features
