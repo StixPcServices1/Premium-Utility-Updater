@@ -1,0 +1,16 @@
+FIXED
+- Fixed Mouse Tool not Detecting Mouse
+- Fixed Disable Useless Features Disabling Bluetooth
+
+NEW
+- Optimize Spotify Config
+
+IMPROVED
+- Updated Fortnite Config
+- Updated Discord Config
+- Improved Disable Useless Features
+- Improved Uninstall Useless Apps
+- Improved Disable Scheduled Tasks
+- Minor UI Improvements
+- Increased Free User Tweak Options
+- Better QoS Detection
