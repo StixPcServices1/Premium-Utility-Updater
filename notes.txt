@@ -1,18 +1,14 @@
-FIXED
-- Fixed Mouse Tool not Detecting Mouse
-- Fixed Disable Useless Features Disabling Bluetooth
-- Fixed Update Getting Stuck on Terms Screen
+ADDED
+- Added AMD X3D CPU Tweaks
+- Added MW4 Config
+- Added Discord Setup for New Premium Users
+- Added Premium Tutorial Page
 
-NEW
-- Optimize Spotify Config
+FIXED
+- Fixed Disable Xbox Services
 
 IMPROVED
-- Smoother Auto-Updates
-- Updated Fortnite Config
-- Updated Discord Config
-- Improved Disable Useless Features
-- Improved Uninstall Useless Apps
-- Improved Disable Scheduled Tasks
+- Updated Disable CPU Bloat
+- Updated Disable Microsoft Store
+- Updated Disable Browser Services
 - Minor UI Improvements
-- Increased Free User Tweak Options
-- Better QoS Detection
